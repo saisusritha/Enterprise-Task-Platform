@@ -199,9 +199,3 @@ openssl rand -hex 32
 cd backend
 ./mvnw test
 ```
-
----
-
-## 📝 License
-
-MIT License — free to use for personal and commercial projects.
